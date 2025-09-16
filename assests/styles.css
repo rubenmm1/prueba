@@ -1,0 +1,67 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 top;
+    padding: 20px;
+}
+
+.dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    /* Botón que activa el dropdown */
+    .dropdown-toggle {
+      background-color: #3498db;
+      color: white;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+      border-radius: 4px;
+      margin-left: 10px;
+    }
+
+    /* Contenido del dropdown */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #f1f1f1;
+      min-width: 160px;
+      box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+      border-radius: 4px;
+      margin-left: 10px;
+    }
+
+    /* Enlaces dentro del dropdown */
+    .dropdown-content a {
+      color: black;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+    }
+
+    /* Efecto hover en los enlaces */
+    .dropdown-content a:hover {
+      background-color: #ddd;
+    }
+
+    /* Mostrar el menú cuando se pasa el ratón */
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .caja{
+        background-color: crimson;
+        padding: 25px 50px;
+        display: inline-block;
+    }
